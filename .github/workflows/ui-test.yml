@@ -133,7 +133,7 @@ jobs:
 
       # Nightly : Setup GCP
       - name: "Nightly : Setup GCP"
-        uses: google-github-actions/setup-gcloud@v1
+        uses: google-github-actions/setup-gcloud@v3
 
       # Nightly : Upload to Google Cloud Storage (GCS)
       - name: "Nightly : Upload to Google Cloud Storage (GCS)"
