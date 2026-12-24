@@ -76,7 +76,7 @@ jobs:
         run: docker compose logs --no-color >& docker-compose.log
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: playwright-report-${{ matrix.PS_VERSION }}
